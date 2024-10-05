@@ -18,6 +18,7 @@ sequenceDiagram
     AccountsUI->>AuthN: POST /public/account/v1/login (lwr login)
     activate AuthN
     Note over AuthN: verify username/password
+    Note over AuthN: check if ooba is enabled
     AuthN->>Norn: POST /internal/rba/v1/assess
     activate Norn
     Norn->>AuthN: <assessment bond>
