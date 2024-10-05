@@ -11,6 +11,6 @@
 ```mermaid
 sequenceDiagram
     Alice->>John: Hello John, how are you?
-    Note over Alice,John: A typical interaction
+    Note over Alice,John: A typical interaction\n line 2
 
 ```
