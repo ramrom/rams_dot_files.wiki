@@ -12,9 +12,4 @@
 sequenceDiagram
     Alice->>John: Hello John, how are you?
     Note over Alice,John: A typical interaction <br/>line 2
-
-.actor {
-  stroke: #ccccff;
-  fill: #ececff;
-}
 ```
