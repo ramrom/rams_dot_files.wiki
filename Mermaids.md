@@ -12,9 +12,13 @@ graph TD;
 sequenceDiagram
     AccountsUI->>AuthN: GET /auth/v3/rba/profile/metadata
     activate AuthN
+    AuthN->>Norn: GET /internal/rba/v1/profile/metadata
+    activate Norn
+    Norn->>AuthN: <profile bond>
     AuthN->>AccountsUI: <profile bond>
-    deactivate AuthN
+    deactivate Norn
     Note over AuthN,AccountsUI: profile bond contains a desc of user client info
+    deactivate AuthN
     AccountsUI->>AuthN: POST /public/account/v1/login (lwr login)
     activate AuthN
     Note over AuthN: verify username/password
