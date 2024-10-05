@@ -11,6 +11,6 @@ graph TD;
 ```mermaid
 sequenceDiagram
     AccountsUI->>AuthN: GET /auth/v3/rba/profile/metadata
-    Note over AccountsUI,AuthN: profile bond contains a desc of user client info
     AuthN->>AccountsUI: <profile bond>
+    Note over AuthN,AccountsUI: profile bond contains a desc of user client info
 ```
