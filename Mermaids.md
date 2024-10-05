@@ -17,6 +17,7 @@ sequenceDiagram
     Note over AuthN,AccountsUI: profile bond contains a desc of user client info
     AccountsUI->>AuthN: POST /public/account/v1/login (lwr login)
     activate AuthN
+    Note over AuthN: test
     AuthN->>Norn: POST /internal/rba/v1/assess
     activate Norn
     Norn->>AuthN: <assessment bond>
