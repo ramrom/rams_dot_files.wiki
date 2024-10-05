@@ -14,5 +14,7 @@ sequenceDiagram
     AuthN->>AccountsUI: <profile bond>
     Note over AuthN,AccountsUI: profile bond contains a desc of user client info
     AccountsUI->>AuthN: POST /public/account/v1/login (lwr login)
+    AuthN->>Norn: POST /internal/rba/v1/assess
+    Norn->>AuthN: <assessment bond>
     AuthN->>AccountsUI: <idp session>
 ```
