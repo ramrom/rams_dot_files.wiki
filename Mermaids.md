@@ -19,7 +19,7 @@ sequenceDiagram
     AuthN->>AccountsUI: <profile bond>
     Note over AuthN,AccountsUI: profile bond contains a desc of user client info
     deactivate AuthN
-    AccountsUI->>AuthN: POST /public/account/v1/login (lwr login)\n<Norn-Meta header has profile bond
+    AccountsUI->>AuthN: POST /public/account/v1/login (lwr login)<br/>Norn-Meta header has profile bond
     activate AuthN
     Note over AuthN: verify username/password
     Note over AuthN: check if ooba is enabled
