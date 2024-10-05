@@ -1,11 +1,11 @@
 # Draw
 
 ```mermaid
-  graph TD;
-      A-->B;
-      A-->C;
-      B-->D;
-      C-->D;
+raph TD;
+   A-->B;
+   A-->C;
+   B-->D;
+   C-->D;
 ```
 
 ```mermaid
