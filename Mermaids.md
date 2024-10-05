@@ -10,6 +10,7 @@ graph TD;
 
 ```mermaid
 sequenceDiagram
-    Alice->>John: Hello John, how are you?
-    Note over Alice,John: A typical interaction <br/>line 2
+    AccountsUI->>AuthN: GET /auth/v3/rba/profile/metadata
+    Note over AccountsUI,AuthN: profile bond contains a desc of user client info
+    AuthN->>AccountsUI: <profile bond>
 ```
