@@ -15,8 +15,8 @@ sequenceDiagram
     AuthN->>Norn: GET /internal/rba/v1/profile/metadata
     activate Norn
     Norn->>AuthN: <profile bond>
-    AuthN->>AccountsUI: <profile bond>
     deactivate Norn
+    AuthN->>AccountsUI: <profile bond>
     Note over AuthN,AccountsUI: profile bond contains a desc of user client info
     deactivate AuthN
     AccountsUI->>AuthN: POST /public/account/v1/login (lwr login)
