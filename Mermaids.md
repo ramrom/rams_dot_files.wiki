@@ -23,6 +23,7 @@ sequenceDiagram
     activate AuthN
     Note over AuthN: verify username/password
     Note over AuthN: check if ooba is enabled
+    Note over AuthN: if ooba enabled and not enrolled, return sms and phone enroll ensues
     AuthN->>Norn: POST /internal/rba/v1/assess
     activate Norn
     Norn->>AuthN: <assessment bond>
